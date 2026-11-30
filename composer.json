@@ -27,7 +27,7 @@
   "require-dev": {
     "phpbench/phpbench": "1.7.0",
     "phpstan/phpstan": "2.3.6",
-    "phpstan/phpstan-strict-rules": "2.1.1",
+    "phpstan/phpstan-strict-rules": "2.1.2",
     "phpunit/phpunit": "11.5.58",
     "rector/rector": "2.8.5",
     "symfony/intl": "7.4.22 || 8.1.10",
