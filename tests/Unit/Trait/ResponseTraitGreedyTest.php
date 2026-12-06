@@ -75,11 +75,10 @@ class ResponseTraitGreedyTest extends TestCase
      */
     private function getMockResponseTrait(string $responseContent): MockResponseTrait
     {
-        $dataMapper = $this->createMock(DataMapper::class);
-        $httpClientResponse = $this->createMock(HttpClientResponseInterface::class);
+        $dataMapper = $this->createStub(DataMapper::class);
+        $httpClientResponse = $this->createStub(HttpClientResponseInterface::class);
 
         $httpClientResponse->method('getContent')
-            ->with(false)
             ->willReturn($responseContent);
 
         return new MockResponseTrait($dataMapper, $httpClientResponse, EndpointEnum::SANDBOX);

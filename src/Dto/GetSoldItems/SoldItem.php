@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Wundii\AfterbuySdk\Dto\GetSoldItems;
 
 use DateTimeInterface;
+use Wundii\AfterbuySdk\Attribute\AfterbuyBool;
 use Wundii\AfterbuySdk\Enum\FulfillmentServiceLevelEnum;
 use Wundii\AfterbuySdk\Enum\InternalItemTypeEnum;
 use Wundii\AfterbuySdk\Enum\ItemPlatFormNameEnum;
@@ -106,6 +107,7 @@ final class SoldItem implements ResponseDtoInterface
         return $this->isAmazonBusiness;
     }
 
+    #[AfterbuyBool]
     public function setIsAmazonBusiness(bool $isAmazonBusiness): void
     {
         $this->isAmazonBusiness = $isAmazonBusiness;
@@ -116,6 +118,7 @@ final class SoldItem implements ResponseDtoInterface
         return $this->isAmazonPrime;
     }
 
+    #[AfterbuyBool]
     public function setIsAmazonPrime(bool $isAmazonPrime): void
     {
         $this->isAmazonPrime = $isAmazonPrime;
@@ -126,6 +129,7 @@ final class SoldItem implements ResponseDtoInterface
         return $this->itemDetailsDone;
     }
 
+    #[AfterbuyBool]
     public function setItemDetailsDone(bool $itemDetailsDone): void
     {
         $this->itemDetailsDone = $itemDetailsDone;
@@ -276,6 +280,7 @@ final class SoldItem implements ResponseDtoInterface
         return $this->ebayFeedbackCompleted;
     }
 
+    #[AfterbuyBool]
     public function setEbayFeedbackCompleted(?bool $ebayFeedbackCompleted): void
     {
         $this->ebayFeedbackCompleted = $ebayFeedbackCompleted;
@@ -286,6 +291,7 @@ final class SoldItem implements ResponseDtoInterface
         return $this->ebayFeedbackReceived;
     }
 
+    #[AfterbuyBool]
     public function setEbayFeedbackReceived(?bool $ebayFeedbackReceived): void
     {
         $this->ebayFeedbackReceived = $ebayFeedbackReceived;
@@ -346,6 +352,7 @@ final class SoldItem implements ResponseDtoInterface
         return $this->isAmazonInvoiced;
     }
 
+    #[AfterbuyBool]
     public function setIsAmazonInvoiced(bool $isAmazonInvoiced): void
     {
         $this->isAmazonInvoiced = $isAmazonInvoiced;
@@ -356,6 +363,7 @@ final class SoldItem implements ResponseDtoInterface
         return $this->isExternalInvoice;
     }
 
+    #[AfterbuyBool]
     public function setIsExternalInvoice(bool $isExternalInvoice): void
     {
         $this->isExternalInvoice = $isExternalInvoice;
@@ -366,6 +374,7 @@ final class SoldItem implements ResponseDtoInterface
         return $this->eBayPlusTransaction;
     }
 
+    #[AfterbuyBool]
     public function setEBayPlusTransaction(bool $eBayPlusTransaction): void
     {
         $this->eBayPlusTransaction = $eBayPlusTransaction;

@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Wundii\AfterbuySdk\Dto\GetShopCatalogs;
 
+use Wundii\AfterbuySdk\Attribute\AfterbuyBool;
 use Wundii\AfterbuySdk\Dto\UpdateCatalogs\Catalog as UpdateCatalog;
 use Wundii\AfterbuySdk\Interface\ResponseDtoInterface;
 use Wundii\DataMapper\Enum\ApproachEnum;
@@ -40,6 +41,7 @@ final class Catalogs implements ResponseDtoInterface
         return $this->hasMoreCatalogs;
     }
 
+    #[AfterbuyBool]
     public function setHasMoreCatalogs(bool $hasMoreCatalogs): void
     {
         $this->hasMoreCatalogs = $hasMoreCatalogs;

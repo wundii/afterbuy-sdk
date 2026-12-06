@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Wundii\AfterbuySdk\Dto\GetShopCatalogs;
 
+use Wundii\AfterbuySdk\Attribute\AfterbuyBool;
 use Wundii\AfterbuySdk\Dto\UpdateCatalogs\Catalog as UpdateCatalog;
 use Wundii\AfterbuySdk\Interface\ResponseDtoInterface;
 
@@ -138,6 +139,7 @@ final class Catalog implements ResponseDtoInterface
         return $this->show;
     }
 
+    #[AfterbuyBool]
     public function setShow(bool $show): void
     {
         $this->show = $show;

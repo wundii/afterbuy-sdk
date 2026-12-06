@@ -12,9 +12,9 @@ class SandboxResponse implements HttpClientResponseInterface
      * @param array<string,string> $headers
      */
     public function __construct(
-        private string $content,
-        private int $statusCode = 200,
-        private array $headers = [],
+        private readonly string $content,
+        private readonly int $statusCode = 200,
+        private readonly array $headers = [],
     ) {
     }
 

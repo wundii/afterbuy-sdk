@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Wundii\AfterbuySdk\Dto\GetListerHistory;
 
 use DateTimeInterface;
+use Wundii\AfterbuySdk\Attribute\AfterbuyBool;
 use Wundii\AfterbuySdk\Enum\EbayCurrencyEnum;
 use Wundii\AfterbuySdk\Enum\ListingCountryEnum;
 use Wundii\AfterbuySdk\Enum\SellStatusEnum;
@@ -199,6 +200,7 @@ final class ListingDetails implements ResponseDtoInterface
         return $this->ebayRelist;
     }
 
+    #[AfterbuyBool]
     public function setEbayRelist(?bool $ebayRelist): void
     {
         $this->ebayRelist = $ebayRelist;

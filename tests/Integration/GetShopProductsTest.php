@@ -380,7 +380,7 @@ class GetShopProductsTest extends TestCase
                             attributName: 'Attribut 4',
                             attributWert: ';1. Wahl;2. Wahl;3. Wahl;4. Wahl',
                             attributTyp: 2,
-                            attributRequired: false,
+                            attributRequired: true,
                         ),
                         new Attribut(
                             attributName: 'Attribut 5',

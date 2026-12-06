@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Wundii\AfterbuySdk\Dto\GetSoldItems;
 
+use Wundii\AfterbuySdk\Attribute\AfterbuyBool;
 use Wundii\AfterbuySdk\Interface\ResponseDtoInterface;
 use Wundii\Structron\Attribute\Description;
 
@@ -27,6 +28,7 @@ final class Orders implements ResponseDtoInterface
         return $this->hasMoreItems;
     }
 
+    #[AfterbuyBool]
     public function setHasMoreItems(bool $hasMoreItems): void
     {
         $this->hasMoreItems = $hasMoreItems;

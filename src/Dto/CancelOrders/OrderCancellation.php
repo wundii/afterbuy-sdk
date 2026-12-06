@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Wundii\AfterbuySdk\Dto\CancelOrders;
 
+use Wundii\AfterbuySdk\Attribute\AfterbuyBool;
 use Wundii\AfterbuySdk\Enum\StockBookingEnum;
 use Wundii\AfterbuySdk\Extension\SimpleXMLExtend;
 use Wundii\AfterbuySdk\Interface\RequestDtoXmlInterface;
@@ -54,6 +55,7 @@ final class OrderCancellation implements RequestDtoXmlInterface
         return $this->hideOrder;
     }
 
+    #[AfterbuyBool]
     public function setHideOrder(?bool $hideOrder): void
     {
         $this->hideOrder = $hideOrder;

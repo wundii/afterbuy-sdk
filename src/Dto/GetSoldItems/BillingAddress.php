@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Wundii\AfterbuySdk\Dto\GetSoldItems;
 
+use Wundii\AfterbuySdk\Attribute\AfterbuyBool;
 use Wundii\AfterbuySdk\Enum\CountryIsoEnum;
 use Wundii\AfterbuySdk\Interface\ResponseDtoInterface;
 
@@ -116,6 +117,7 @@ final class BillingAddress implements ResponseDtoInterface
         return $this->isMerchant;
     }
 
+    #[AfterbuyBool]
     public function setIsMerchant(bool $isMerchant): void
     {
         $this->isMerchant = $isMerchant;

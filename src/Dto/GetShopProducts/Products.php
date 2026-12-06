@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Wundii\AfterbuySdk\Dto\GetShopProducts;
 
+use Wundii\AfterbuySdk\Attribute\AfterbuyBool;
 use Wundii\AfterbuySdk\Interface\ResponseDtoInterface;
 use Wundii\DataMapper\Enum\ApproachEnum;
 use Wundii\Structron\Attribute\Approach;
@@ -33,6 +34,7 @@ final class Products implements ResponseDtoInterface
         return $this->hasMoreProducts;
     }
 
+    #[AfterbuyBool]
     public function setHasMoreProducts(bool $hasMoreProducts): void
     {
         $this->hasMoreProducts = $hasMoreProducts;

@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Wundii\AfterbuySdk\Dto\GetShopProducts;
 
 use DateTimeInterface;
+use Wundii\AfterbuySdk\Attribute\AfterbuyBool;
 use Wundii\AfterbuySdk\Interface\ResponseDtoInterface;
 use Wundii\Structron\Attribute\Description;
 
@@ -43,6 +44,7 @@ final class Discount implements ResponseDtoInterface
         return $this->discountActive;
     }
 
+    #[AfterbuyBool]
     public function setDiscountActive(bool $discountActive): void
     {
         $this->discountActive = $discountActive;

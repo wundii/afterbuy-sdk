@@ -271,6 +271,7 @@ class GetSoldItemsTest extends TestCase
                 [
                     new SoldItem(
                         itemId: 123456,
+                        itemDetailsDone: true,
                         anr: 12345678,
                         fulfillmentServiceLevelEnum: FulfillmentServiceLevelEnum::STANDARD,
                         platformSpecificOrderId: '01-2345-6789',
@@ -514,7 +515,7 @@ class GetSoldItemsTest extends TestCase
         $this->assertSame('Positive', $item->getEbayFeedbackCommentType());
         $this->assertFalse($item->isAmazonBusiness());
         $this->assertFalse($item->isAmazonPrime());
-        $this->assertFalse($item->isItemDetailsDone());
+        $this->assertTrue($item->isItemDetailsDone());
         $this->assertFalse($item->isExternalInvoice());
         $this->assertFalse($item->isExternalInvoice());
         $itemOriginalCurrency = $item->getItemOriginalCurrency();

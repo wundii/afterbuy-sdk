@@ -13,13 +13,13 @@ use Wundii\Structron\Attribute\Structron;
 
 #[Structron('Holds a list of order cancellations.')]
 #[Approach(ApproachEnum::CONSTRUCTOR)]
-final class OrderCancellations implements RequestDtoXmlInterface
+final readonly class OrderCancellations implements RequestDtoXmlInterface
 {
     /**
      * @param OrderCancellation[] $orderCancellations
      */
     public function __construct(
-        private readonly array $orderCancellations = [],
+        private array $orderCancellations = [],
     ) {
     }
 

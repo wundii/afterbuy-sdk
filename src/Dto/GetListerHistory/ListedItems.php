@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Wundii\AfterbuySdk\Dto\GetListerHistory;
 
+use Wundii\AfterbuySdk\Attribute\AfterbuyBool;
 use Wundii\AfterbuySdk\Interface\ResponseDtoInterface;
 use Wundii\DataMapper\Enum\ApproachEnum;
 use Wundii\Structron\Attribute\Approach;
@@ -34,6 +35,7 @@ final class ListedItems implements ResponseDtoInterface
         return $this->hasMoreProducts;
     }
 
+    #[AfterbuyBool]
     public function setHasMoreProducts(bool $hasMoreProducts): void
     {
         $this->hasMoreProducts = $hasMoreProducts;

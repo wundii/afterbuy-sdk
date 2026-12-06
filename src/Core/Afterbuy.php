@@ -54,11 +54,9 @@ readonly class Afterbuy
         private bool $debugMode = false,
         ?array $classMap = null,
     ) {
-        if ($classMap === null) {
-            $classMap = [
-                DateTimeInterface::class => DateTime::class,
-            ];
-        }
+        $classMap ??= [
+            DateTimeInterface::class => DateTime::class,
+        ];
 
         $dataConfig = new DataConfig(
             approachEnum: ApproachEnum::SETTER,

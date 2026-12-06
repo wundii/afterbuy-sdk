@@ -205,11 +205,10 @@ class ResponseTraitTest extends TestCase
         ?ResponseErrorList $errorList = null,
         ?ResponseWarningList $warningList = null,
     ): MockResponseTrait {
-        $dataMapper = $this->createMock(DataMapper::class);
-        $httpClientResponse = $this->createMock(HttpClientResponseInterface::class);
+        $dataMapper = $this->createStub(DataMapper::class);
+        $httpClientResponse = $this->createStub(HttpClientResponseInterface::class);
 
         $httpClientResponse->method('getContent')
-            ->with(false)
             ->willReturn($responseContent);
 
         $httpClientResponse->method('getStatusCode')

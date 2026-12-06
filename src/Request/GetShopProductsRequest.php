@@ -19,7 +19,7 @@ use Wundii\AfterbuySdk\Response\GetShopProductsResponse;
 
 final readonly class GetShopProductsRequest implements RequestInterface
 {
-    public const MAX_SHOP_ITEMS = 250;
+    public const int MAX_SHOP_ITEMS = 250;
 
     /**
      * @param GetShopProductsFilterInterface[] $filter

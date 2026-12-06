@@ -6,6 +6,7 @@ namespace Wundii\AfterbuySdk\Dto\UpdateCatalogs;
 
 use InvalidArgumentException;
 use Symfony\Component\Validator\Constraints as Assert;
+use Wundii\AfterbuySdk\Attribute\AfterbuyBool;
 use Wundii\AfterbuySdk\Enum\UpdateActionCatalogsEnum;
 use Wundii\AfterbuySdk\Extension\SimpleXMLExtend;
 use Wundii\AfterbuySdk\Interface\RequestDtoXmlInterface;
@@ -177,6 +178,7 @@ final class Catalog implements RequestDtoXmlInterface
         return $this->showCatalog;
     }
 
+    #[AfterbuyBool]
     public function setShowCatalog(?bool $showCatalog): void
     {
         $this->showCatalog = $showCatalog;

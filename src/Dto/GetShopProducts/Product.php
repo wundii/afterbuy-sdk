@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Wundii\AfterbuySdk\Dto\GetShopProducts;
 
 use DateTimeInterface;
+use Wundii\AfterbuySdk\Attribute\AfterbuyBool;
 use Wundii\AfterbuySdk\Enum\AgeGroupEnum;
 use Wundii\AfterbuySdk\Enum\BaseProductFlagEnum;
 use Wundii\AfterbuySdk\Enum\ConditionEnum;
@@ -214,6 +215,7 @@ final class Product implements ResponseDtoInterface
         return $this->availableShop;
     }
 
+    #[AfterbuyBool]
     public function setAvailableShop(bool $availableShop): void
     {
         $this->availableShop = $availableShop;
@@ -366,6 +368,7 @@ final class Product implements ResponseDtoInterface
         return $this->discontinued;
     }
 
+    #[AfterbuyBool]
     public function setDiscontinued(bool $discontinued): void
     {
         $this->discontinued = $discontinued;
@@ -564,6 +567,7 @@ final class Product implements ResponseDtoInterface
         return $this->froogle;
     }
 
+    #[AfterbuyBool]
     public function setFroogle(bool $froogle): void
     {
         $this->froogle = $froogle;
@@ -674,6 +678,7 @@ final class Product implements ResponseDtoInterface
         return $this->kelkoo;
     }
 
+    #[AfterbuyBool]
     public function setKelkoo(bool $kelkoo): void
     {
         $this->kelkoo = $kelkoo;
@@ -764,6 +769,7 @@ final class Product implements ResponseDtoInterface
         return $this->mergeStock;
     }
 
+    #[AfterbuyBool]
     public function setMergeStock(bool $mergeStock): void
     {
         $this->mergeStock = $mergeStock;
@@ -998,6 +1004,7 @@ final class Product implements ResponseDtoInterface
         return $this->stock;
     }
 
+    #[AfterbuyBool]
     public function setStock(bool $stock): void
     {
         $this->stock = $stock;
@@ -1074,6 +1081,7 @@ final class Product implements ResponseDtoInterface
         return $this->titleReplace;
     }
 
+    #[AfterbuyBool]
     public function setTitleReplace(bool $titleReplace): void
     {
         $this->titleReplace = $titleReplace;
@@ -1214,6 +1222,7 @@ final class Product implements ResponseDtoInterface
         return $this->facebook;
     }
 
+    #[AfterbuyBool]
     public function setFacebook(bool $facebook): void
     {
         $this->facebook = $facebook;

@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Wundii\AfterbuySdk\Dto\GetMailTemplates;
 
+use Wundii\AfterbuySdk\Attribute\AfterbuyBool;
 use Wundii\AfterbuySdk\Interface\ResponseDtoInterface;
 use Wundii\Structron\Attribute\Description;
 
@@ -25,6 +26,7 @@ final class MailTemplate implements ResponseDtoInterface
         return $this->templateHtml;
     }
 
+    #[AfterbuyBool]
     public function setTemplateHtml(bool $templateHtml): void
     {
         $this->templateHtml = $templateHtml;

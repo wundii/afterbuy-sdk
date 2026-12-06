@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Wundii\AfterbuySdk\Dto\GetSoldItems;
 
 use DateTimeInterface;
+use Wundii\AfterbuySdk\Attribute\AfterbuyBool;
 use Wundii\AfterbuySdk\Interface\ResponseDtoInterface;
 use Wundii\Structron\Attribute\Description;
 
@@ -246,6 +247,7 @@ final class Order implements ResponseDtoInterface
         return $this->containsEbayPlusTransaction;
     }
 
+    #[AfterbuyBool]
     public function setContainsEbayPlusTransaction(bool $containsEbayPlusTransaction): void
     {
         $this->containsEbayPlusTransaction = $containsEbayPlusTransaction;

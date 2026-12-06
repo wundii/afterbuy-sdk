@@ -13,7 +13,7 @@ use Wundii\AfterbuySdk\Interface\AfterbuyGlobalInterface;
 
 final class AfterbuyGlobal implements AfterbuyGlobalInterface
 {
-    public const DefaultXmlRoot = '<?xml version="1.0" encoding="utf-8"?><Request></Request>';
+    public const string DefaultXmlRoot = '<?xml version="1.0" encoding="utf-8"?><Request></Request>';
 
     private string $callName = 'noCallNameSet';
 

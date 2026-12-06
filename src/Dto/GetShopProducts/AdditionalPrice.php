@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Wundii\AfterbuySdk\Dto\GetShopProducts;
 
+use Wundii\AfterbuySdk\Attribute\AfterbuyBool;
 use Wundii\AfterbuySdk\Interface\ResponseDtoInterface;
 use Wundii\Structron\Attribute\Description;
 
@@ -43,6 +44,7 @@ final class AdditionalPrice implements ResponseDtoInterface
         return $this->pretax;
     }
 
+    #[AfterbuyBool]
     public function setPretax(?bool $pretax): void
     {
         $this->pretax = $pretax;

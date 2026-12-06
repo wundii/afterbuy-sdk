@@ -7,6 +7,7 @@ namespace Wundii\AfterbuySdk\Dto\UpdateSoldItems;
 use DateTimeInterface;
 use InvalidArgumentException;
 use Symfony\Component\Validator\Constraints as Assert;
+use Wundii\AfterbuySdk\Attribute\AfterbuyBool;
 use Wundii\AfterbuySdk\Extension\SimpleXMLExtend;
 use Wundii\AfterbuySdk\Interface\RequestDtoXmlInterface;
 use Wundii\Structron\Attribute\Description;
@@ -145,6 +146,7 @@ final class Order implements RequestDtoXmlInterface
         return $this->hideOrder;
     }
 
+    #[AfterbuyBool]
     public function setHideOrder(?bool $hideOrder): void
     {
         $this->hideOrder = $hideOrder;
@@ -205,6 +207,7 @@ final class Order implements RequestDtoXmlInterface
         return $this->orderExported;
     }
 
+    #[AfterbuyBool]
     public function setOrderExported(?bool $orderExported): void
     {
         $this->orderExported = $orderExported;

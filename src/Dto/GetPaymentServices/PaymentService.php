@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Wundii\AfterbuySdk\Dto\GetPaymentServices;
 
+use Wundii\AfterbuySdk\Attribute\AfterbuyBool;
 use Wundii\AfterbuySdk\Interface\ResponseDtoInterface;
 use Wundii\Structron\Attribute\Description;
 
@@ -45,6 +46,7 @@ final class PaymentService implements ResponseDtoInterface
         return $this->default;
     }
 
+    #[AfterbuyBool]
     public function setDefault(bool $default): void
     {
         $this->default = $default;
@@ -135,6 +137,7 @@ final class PaymentService implements ResponseDtoInterface
         return $this->standardForAll;
     }
 
+    #[AfterbuyBool]
     public function setStandardForAll(bool $standardForAll): void
     {
         $this->standardForAll = $standardForAll;

@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Wundii\AfterbuySdk\Dto\GetShopProducts;
 
+use Wundii\AfterbuySdk\Attribute\AfterbuyBool;
 use Wundii\AfterbuySdk\Interface\ResponseDtoInterface;
 
 final class Attribut implements ResponseDtoInterface
@@ -31,6 +32,7 @@ final class Attribut implements ResponseDtoInterface
         return $this->attributRequired;
     }
 
+    #[AfterbuyBool]
     public function setAttributRequired(bool $attributRequired): void
     {
         $this->attributRequired = $attributRequired;

@@ -152,7 +152,7 @@ class SimpleXMLExtendTest extends TestCase
             }
         };
 
-        $filterMock = $this->createMock(FilterInterface::class);
+        $filterMock = $this->createStub(FilterInterface::class);
         $filterMock->method('getFilterName')
             ->willReturn('TestFilter');
         $filterMock->method('getFilterValues')
@@ -170,7 +170,7 @@ class SimpleXMLExtendTest extends TestCase
     {
         $xml = $this->newDocument();
 
-        $filterMock = $this->createMock(ProductFilterInterface::class);
+        $filterMock = $this->createStub(ProductFilterInterface::class);
         $filterMock->method('getName')
             ->willReturn('ArtNr');
         $filterMock->method('getValue')

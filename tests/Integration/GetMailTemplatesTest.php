@@ -93,7 +93,7 @@ class GetMailTemplatesTest extends TestCase
                     'rechnugstest',
                     'rechnungstest',
                     'rechnungstest',
-                    false,
+                    true,
                 ),
             ],
         );

@@ -13,13 +13,13 @@ use Wundii\Structron\Attribute\Structron;
 
 #[Structron('Holds a list of orders to update.')]
 #[Approach(ApproachEnum::CONSTRUCTOR)]
-final class Orders implements RequestDtoXmlInterface
+final readonly class Orders implements RequestDtoXmlInterface
 {
     /**
      * @param Order[] $orders
      */
     public function __construct(
-        private readonly array $orders = [],
+        private array $orders = [],
     ) {
     }
 

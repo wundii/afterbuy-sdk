@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Wundii\AfterbuySdk\Dto\GetStockInfo;
 
+use Wundii\AfterbuySdk\Attribute\AfterbuyBool;
 use Wundii\AfterbuySdk\Interface\ResponseDtoInterface;
 use Wundii\Structron\Attribute\Description;
 
@@ -57,6 +58,7 @@ final class Product implements ResponseDtoInterface
         return $this->available;
     }
 
+    #[AfterbuyBool]
     public function setAvailable(bool $available): void
     {
         $this->available = $available;
@@ -77,6 +79,7 @@ final class Product implements ResponseDtoInterface
         return $this->discontinued;
     }
 
+    #[AfterbuyBool]
     public function setDiscontinued(bool $discontinued): void
     {
         $this->discontinued = $discontinued;
@@ -87,6 +90,7 @@ final class Product implements ResponseDtoInterface
         return $this->stock;
     }
 
+    #[AfterbuyBool]
     public function setStock(bool $stock): void
     {
         $this->stock = $stock;
@@ -117,6 +121,7 @@ final class Product implements ResponseDtoInterface
         return $this->mergeStock;
     }
 
+    #[AfterbuyBool]
     public function setMergeStock(bool $mergeStock): void
     {
         $this->mergeStock = $mergeStock;
